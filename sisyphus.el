@@ -37,7 +37,7 @@
 ;; This package adds three commands to the `magit-tag' menu.
 
 ;; `sisyphus-bump-package-requires' bumps the versions of dependencies
-;; in the ~Package-Requires~ header of the visited library.
+;; in the "Package-Requires" header of the visited library.
 
 ;; `sisyphus-bump-copyright' bumps the copyright years in libraries,
 ;; test files and manuals, and commits the result.
